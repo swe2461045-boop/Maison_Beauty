@@ -3,7 +3,12 @@ import react from '@vitejs/plugin-react';
 
 export default defineConfig({
   plugins: [react()],
-  base: '/Beauty_Booking/',
-  build: { outDir: 'docs', emptyOutDir: true },
-  server: { host: '127.0.0.1' },
+  base: '/Maison_Beauty/',
+  build: {
+    outDir: 'docs',
+    emptyOutDir: true
+  },
+  server: {
+    host: '127.0.0.1'
+  },
 });
